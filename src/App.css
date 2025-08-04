@@ -1,0 +1,59 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: url("https://nationaleconomy.com/wp-content/uploads/2022/09/Bitcoin-Motion.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  min-height: 100vh;
+}
+.main-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 50vh;
+  width: 40vw;
+  background-color: rgb(9, 86, 86);
+  border-radius: 10px;
+  gap: 20px;
+}
+.inputa {
+  width: 80px;
+  height: 30px;
+  border-radius: 5px;
+  text-decoration: none;
+  border: none;
+}
+
+select {
+  width: 60px;
+  height: 33px;
+  border-radius: 5px;
+  margin: 0 10px;
+}
+
+button {
+  width: 80px;
+  height: 30px;
+  border-radius: 5px;
+  text-decoration: none;
+  border: none;
+  background-color: red;
+  color: #fff;
+}
+
+@media (max-width: 599px) {
+  .container {
+    height: 45vh;
+    width: 98vw;
+    background-color: rgb(9, 86, 86);
+    border-radius: 10px;
+  }
+}
